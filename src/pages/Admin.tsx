@@ -17,6 +17,8 @@ import {
 import { useServices } from "@/hooks/useServices";
 import type { Service, ServiceCategory, PriceTier } from "@/data/services";
 import { toast } from "@/hooks/use-toast";
+import ThemeToggle from "@/components/ThemeToggle";
+import { getStoredLeads } from "@/lib/leads";
 
 type Tab = "services" | "pricing" | "overview";
 
@@ -76,6 +78,7 @@ const Admin = () => {
       description: "Description",
       icon: "📁",
       parameters: [],
+      addons: [],
     };
     setServices(
       services.map((s) =>
@@ -302,6 +305,7 @@ const Admin = () => {
       ),
     0
   );
+  const totalLeads = getStoredLeads().length;
 
   const tabs: { id: Tab; label: string; icon: React.ReactNode }[] = [
     { id: "overview", label: "Overview", icon: <Layers className="w-4 h-4" /> },
@@ -328,6 +332,7 @@ const Admin = () => {
             </div>
           </div>
           <div className="flex items-center gap-2">
+            <ThemeToggle className="hidden md:inline-flex" />
             <button
               onClick={handleReset}
               className="flex items-center gap-2 px-4 py-2 rounded-lg text-sm border border-border text-muted-foreground hover:text-foreground hover:border-destructive/50 transition-colors"
@@ -373,11 +378,12 @@ const Admin = () => {
               exit={{ opacity: 0, y: -10 }}
               className="space-y-6"
             >
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
                 {[
                   { label: "Services", value: totalServices, icon: "📦" },
                   { label: "Categories", value: totalCategories, icon: "📁" },
                   { label: "Price Tiers", value: totalTiers, icon: "💰" },
+                  { label: "Stored Leads", value: totalLeads, icon: "📬" },
                 ].map((stat) => (
                   <div
                     key={stat.label}

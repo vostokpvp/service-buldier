@@ -1,18 +1,13 @@
-import { useState, useEffect } from "react";
-import { services as defaultServices, type Service } from "@/data/services";
-
-const STORAGE_KEY = "admin_services_data";
+import { useEffect, useState } from "react";
+import { cloneServices, type Service } from "@/data/services";
+import { getStorageItem, removeStorageItem, setStorageItem, STORAGE_KEYS } from "@/lib/storage";
 
 export function getStoredServices(): Service[] {
-  try {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored) return JSON.parse(stored);
-  } catch {}
-  return defaultServices;
+  return getStorageItem<Service[]>(STORAGE_KEYS.services, cloneServices());
 }
 
 export function setStoredServices(data: Service[]) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  setStorageItem(STORAGE_KEYS.services, data);
 }
 
 export function useServices() {
@@ -23,8 +18,8 @@ export function useServices() {
   }, [data]);
 
   const resetToDefaults = () => {
-    localStorage.removeItem(STORAGE_KEY);
-    setData(defaultServices);
+    removeStorageItem(STORAGE_KEYS.services);
+    setData(cloneServices());
   };
 
   return { services: data, setServices: setData, resetToDefaults };

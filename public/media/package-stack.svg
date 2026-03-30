@@ -1,0 +1,66 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="48" x2="1016" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2438"/>
+      <stop offset="1" stop-color="#0D1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="321" y1="138" x2="897" y2="728" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A5B"/>
+      <stop offset="1" stop-color="#45B6D9"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="722" y1="231" x2="986" y2="503" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD4C2"/>
+      <stop offset="1" stop-color="#FF8A5B"/>
+    </linearGradient>
+    <filter id="shadow" x="180" y="114" width="857" height="651" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="32"/>
+      <feGaussianBlur stdDeviation="32"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0156863 0 0 0 0 0.0431373 0 0 0 0 0.109804 0 0 0 0.35 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_2"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_2" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" rx="52" fill="url(#bg)"/>
+  <circle cx="932" cy="178" r="148" fill="#FF8A5B" fill-opacity="0.16"/>
+  <circle cx="244" cy="114" r="122" fill="#45B6D9" fill-opacity="0.14"/>
+  <circle cx="1016" cy="716" r="186" fill="#45B6D9" fill-opacity="0.11"/>
+
+  <g filter="url(#shadow)">
+    <rect x="244" y="146" width="728" height="522" rx="38" fill="#12192A"/>
+    <rect x="244" y="146" width="728" height="522" rx="38" stroke="#253149"/>
+    <rect x="284" y="186" width="648" height="74" rx="24" fill="#1D2740"/>
+    <rect x="314" y="213" width="156" height="20" rx="10" fill="#45B6D9" fill-opacity="0.4"/>
+    <rect x="778" y="205" width="116" height="38" rx="19" fill="#213453"/>
+    <rect x="795" y="216" width="82" height="15" rx="7.5" fill="#CDD8E7"/>
+
+    <rect x="284" y="292" width="382" height="332" rx="30" fill="#182237"/>
+    <rect x="696" y="292" width="236" height="156" rx="30" fill="#182237"/>
+    <rect x="696" y="468" width="236" height="156" rx="30" fill="#182237"/>
+
+    <rect x="316" y="328" width="318" height="190" rx="28" fill="url(#accent)"/>
+    <rect x="344" y="362" width="112" height="20" rx="10" fill="white" fill-opacity="0.72"/>
+    <rect x="344" y="396" width="202" height="14" rx="7" fill="white" fill-opacity="0.34"/>
+    <rect x="344" y="429" width="154" height="14" rx="7" fill="white" fill-opacity="0.34"/>
+    <rect x="344" y="472" width="146" height="32" rx="16" fill="#111827" fill-opacity="0.16"/>
+    <rect x="364" y="483" width="108" height="10" rx="5" fill="white" fill-opacity="0.66"/>
+
+    <rect x="724" y="324" width="180" height="28" rx="14" fill="#CDD8E7" fill-opacity="0.86"/>
+    <rect x="724" y="370" width="116" height="74" rx="22" fill="url(#warm)"/>
+    <rect x="854" y="370" width="50" height="74" rx="22" fill="#243552"/>
+    <rect x="724" y="506" width="182" height="18" rx="9" fill="#CDD8E7" fill-opacity="0.36"/>
+    <rect x="724" y="542" width="158" height="18" rx="9" fill="#CDD8E7" fill-opacity="0.26"/>
+    <rect x="724" y="578" width="124" height="18" rx="9" fill="#CDD8E7" fill-opacity="0.2"/>
+
+    <path d="M748 432C771.16 390.667 798.354 370 829.583 370C860.813 370 891.285 386.667 921 420" stroke="#FFD9CC" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <rect x="160" y="708" width="214" height="92" rx="28" fill="#141C2F" stroke="#2B3A58"/>
+  <rect x="192" y="740" width="88" height="18" rx="9" fill="#FF8A5B"/>
+  <rect x="298" y="740" width="44" height="18" rx="9" fill="#45B6D9"/>
+
+  <rect x="842" y="96" width="194" height="86" rx="28" fill="#141C2F" stroke="#2B3A58"/>
+  <rect x="874" y="128" width="126" height="16" rx="8" fill="#CDD8E7" fill-opacity="0.78"/>
+</svg>

@@ -1,0 +1,506 @@
+{
+  "site": {
+    "brandName": "Service Builder",
+    "heroBadge": "Interactive service builder with live discounts",
+    "heroTitle": "Build a growth-ready service package in 1 minute",
+    "heroDescription": "Mix SMM, mobile content, targeted ads, and design into one clear quote. Every volume tier updates instantly, so clients see their savings while they build.",
+    "heroStats": [
+      {
+        "value": "4",
+        "label": "core service directions"
+      },
+      {
+        "value": "18",
+        "label": "editable volume packages"
+      },
+      {
+        "value": "24/7",
+        "label": "instant quote visibility"
+      }
+    ],
+    "visualCards": [
+      {
+        "title": "Creator-ready packages",
+        "description": "Bundle reels, stories, editing, and analytics into one production sprint without manual calculations.",
+        "image": "/media/creator-studio.svg"
+      },
+      {
+        "title": "Transparent discount ladder",
+        "description": "Show the old price, the new price, and the savings at every step to push higher-value selections.",
+        "image": "/media/package-stack.svg"
+      },
+      {
+        "title": "Sales-friendly handoff",
+        "description": "The final request stores the selected services, parameters, and total so your team can follow up quickly.",
+        "image": "/media/performance-board.svg"
+      }
+    ],
+    "builderEyebrow": "Interactive service builder",
+    "builderTitle": "Choose services, unlock volume savings, and send a polished request",
+    "builderDescription": "Every package uses configurable tiers from the local JSON database, so pricing and discounts can be updated without rewriting the UI.",
+    "contactTitle": "Send your package in one click",
+    "contactDescription": "The form stores the selected package, parameters, old total, final total, and contact details locally so the lead can be reviewed or connected to a backend later.",
+    "contactTrustPoints": [
+      "Package snapshot with all selected services and pricing",
+      "Clean mobile-first form layout for faster submissions",
+      "Ready for CRM, Sheets, or API integration later"
+    ]
+  },
+  "services": [
+    {
+      "id": "smm",
+      "name": "SMM",
+      "description": "Monthly social media management, planning, and reporting",
+      "icon": "📱",
+      "categories": [
+        {
+          "id": "page-management",
+          "name": "Page Management",
+          "description": "Full account care with publishing, moderation, and reports",
+          "icon": "📈",
+          "addons": [
+            {
+              "id": "community-management",
+              "name": "Community replies",
+              "description": "Daily DMs and comment handling during business hours",
+              "price": 120
+            },
+            {
+              "id": "story-adaptation",
+              "name": "Story adaptation",
+              "description": "Turn feed content into weekly branded stories",
+              "price": 95
+            },
+            {
+              "id": "monthly-analytics",
+              "name": "Advanced analytics",
+              "description": "Deep engagement and content performance review",
+              "price": 80
+            }
+          ],
+          "parameters": [
+            {
+              "id": "months",
+              "name": "Management duration",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 1,
+                  "label": "1 month",
+                  "pricePerUnit": 540
+                },
+                {
+                  "quantity": 3,
+                  "label": "3 months",
+                  "pricePerUnit": 470
+                },
+                {
+                  "quantity": 6,
+                  "label": "6 months",
+                  "pricePerUnit": 420
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "content-plan",
+          "name": "Content Plan",
+          "description": "Monthly strategic plan with ideas, hooks, and calendar",
+          "icon": "🗂️",
+          "addons": [
+            {
+              "id": "trend-research",
+              "name": "Trend research",
+              "description": "Monthly format and audio trend shortlist",
+              "price": 65
+            },
+            {
+              "id": "caption-pack",
+              "name": "Caption pack",
+              "description": "Caption drafts for every planned content piece",
+              "price": 90
+            }
+          ],
+          "parameters": [
+            {
+              "id": "months",
+              "name": "Planning horizon",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 1,
+                  "label": "1 month",
+                  "pricePerUnit": 260
+                },
+                {
+                  "quantity": 3,
+                  "label": "3 months",
+                  "pricePerUnit": 215
+                },
+                {
+                  "quantity": 6,
+                  "label": "6 months",
+                  "pricePerUnit": 185
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobile-content",
+      "name": "Mobile Content Creation",
+      "description": "Short-form production for reels, stories, ads, and launches",
+      "icon": "🎬",
+      "categories": [
+        {
+          "id": "reels-batch",
+          "name": "Reels Batch Production",
+          "description": "Fast vertical video production for product and personal brands",
+          "icon": "🎥",
+          "addons": [
+            {
+              "id": "story-pack",
+              "name": "Story pack",
+              "description": "5 supporting story frames for every production batch",
+              "price": 90
+            },
+            {
+              "id": "advanced-editing",
+              "name": "Advanced editing",
+              "description": "Motion captions, transitions, and sound polish",
+              "price": 130
+            },
+            {
+              "id": "performance-review",
+              "name": "Performance review",
+              "description": "Post-release hook and retention breakdown",
+              "price": 75
+            }
+          ],
+          "parameters": [
+            {
+              "id": "videos",
+              "name": "Number of videos",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 3,
+                  "label": "3 videos",
+                  "pricePerUnit": 170
+                },
+                {
+                  "quantity": 8,
+                  "label": "8 videos",
+                  "pricePerUnit": 138
+                },
+                {
+                  "quantity": 15,
+                  "label": "15 videos",
+                  "pricePerUnit": 118
+                },
+                {
+                  "quantity": 24,
+                  "label": "24 videos",
+                  "pricePerUnit": 96
+                }
+              ]
+            },
+            {
+              "id": "months",
+              "name": "Retainer duration",
+              "type": "duration",
+              "tiers": [
+                {
+                  "quantity": 1,
+                  "label": "1 month",
+                  "pricePerUnit": 120
+                },
+                {
+                  "quantity": 3,
+                  "label": "3 months",
+                  "pricePerUnit": 100
+                },
+                {
+                  "quantity": 6,
+                  "label": "6 months",
+                  "pricePerUnit": 85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ugc-session",
+          "name": "UGC Creator Session",
+          "description": "Authentic creator-style content for ads and product launches",
+          "icon": "🧑‍🎤",
+          "addons": [
+            {
+              "id": "raw-footage",
+              "name": "Raw footage access",
+              "description": "Receive all approved clips for later reuse",
+              "price": 110
+            },
+            {
+              "id": "hook-testing",
+              "name": "Hook testing set",
+              "description": "3 extra hook variants for paid media testing",
+              "price": 95
+            }
+          ],
+          "parameters": [
+            {
+              "id": "deliverables",
+              "name": "UGC deliverables",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 2,
+                  "label": "2 videos",
+                  "pricePerUnit": 210
+                },
+                {
+                  "quantity": 6,
+                  "label": "6 videos",
+                  "pricePerUnit": 182
+                },
+                {
+                  "quantity": 10,
+                  "label": "10 videos",
+                  "pricePerUnit": 160
+                },
+                {
+                  "quantity": 16,
+                  "label": "16 videos",
+                  "pricePerUnit": 138
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "targeted-ads",
+      "name": "Targeted Ads",
+      "description": "Paid acquisition systems for launches, leads, and retargeting",
+      "icon": "🎯",
+      "categories": [
+        {
+          "id": "campaign-setup",
+          "name": "Campaign Setup",
+          "description": "Strategic structure, creatives briefing, tracking, and launch",
+          "icon": "🚀",
+          "addons": [
+            {
+              "id": "creative-brief",
+              "name": "Creative brief",
+              "description": "Hooks, angles, and references for ad creatives",
+              "price": 85
+            },
+            {
+              "id": "retargeting-layer",
+              "name": "Retargeting layer",
+              "description": "Additional audience and conversion recovery structure",
+              "price": 120
+            }
+          ],
+          "parameters": [
+            {
+              "id": "platforms",
+              "name": "Number of platforms",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 1,
+                  "label": "1 platform",
+                  "pricePerUnit": 520
+                },
+                {
+                  "quantity": 2,
+                  "label": "2 platforms",
+                  "pricePerUnit": 430
+                },
+                {
+                  "quantity": 3,
+                  "label": "3 platforms",
+                  "pricePerUnit": 370
+                }
+              ]
+            },
+            {
+              "id": "months",
+              "name": "Management duration",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 1,
+                  "label": "1 month",
+                  "pricePerUnit": 330
+                },
+                {
+                  "quantity": 3,
+                  "label": "3 months",
+                  "pricePerUnit": 270
+                },
+                {
+                  "quantity": 6,
+                  "label": "6 months",
+                  "pricePerUnit": 225
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lead-generation",
+          "name": "Lead Generation Sprint",
+          "description": "Performance package focused on qualified inbound leads",
+          "icon": "📬",
+          "addons": [
+            {
+              "id": "crm-handoff",
+              "name": "CRM handoff setup",
+              "description": "Lead routing logic for the sales team",
+              "price": 140
+            },
+            {
+              "id": "reporting-dashboard",
+              "name": "Reporting dashboard",
+              "description": "Custom weekly dashboard with CPL and pipeline metrics",
+              "price": 115
+            }
+          ],
+          "parameters": [
+            {
+              "id": "adsets",
+              "name": "Number of ad sets",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 2,
+                  "label": "2 ad sets",
+                  "pricePerUnit": 240
+                },
+                {
+                  "quantity": 5,
+                  "label": "5 ad sets",
+                  "pricePerUnit": 205
+                },
+                {
+                  "quantity": 10,
+                  "label": "10 ad sets",
+                  "pricePerUnit": 180
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "description": "Brand systems and marketing visuals for fast-moving teams",
+      "icon": "🎨",
+      "categories": [
+        {
+          "id": "brand-identity",
+          "name": "Brand Identity",
+          "description": "Logo direction, typography, colors, and usage rules",
+          "icon": "✨",
+          "addons": [
+            {
+              "id": "brand-guidelines",
+              "name": "Brand guidelines",
+              "description": "Mini brand book with usage examples",
+              "price": 150
+            },
+            {
+              "id": "social-kit",
+              "name": "Social starter kit",
+              "description": "Profile, highlight, and story cover assets",
+              "price": 120
+            }
+          ],
+          "parameters": [
+            {
+              "id": "concepts",
+              "name": "Identity depth",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 1,
+                  "label": "Starter",
+                  "pricePerUnit": 980
+                },
+                {
+                  "quantity": 2,
+                  "label": "Growth",
+                  "pricePerUnit": 820
+                },
+                {
+                  "quantity": 3,
+                  "label": "Signature",
+                  "pricePerUnit": 690
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social-graphics",
+          "name": "Social Graphics",
+          "description": "Visual design packages for campaigns and monthly posting",
+          "icon": "🖼️",
+          "addons": [
+            {
+              "id": "source-files",
+              "name": "Source files",
+              "description": "Editable layered source package",
+              "price": 90
+            },
+            {
+              "id": "resize-pack",
+              "name": "Resize pack",
+              "description": "Adapt approved designs to multiple placements",
+              "price": 110
+            }
+          ],
+          "parameters": [
+            {
+              "id": "designs",
+              "name": "Number of graphics",
+              "type": "quantity",
+              "tiers": [
+                {
+                  "quantity": 5,
+                  "label": "5 designs",
+                  "pricePerUnit": 58
+                },
+                {
+                  "quantity": 12,
+                  "label": "12 designs",
+                  "pricePerUnit": 46
+                },
+                {
+                  "quantity": 24,
+                  "label": "24 designs",
+                  "pricePerUnit": 38
+                },
+                {
+                  "quantity": 40,
+                  "label": "40 designs",
+                  "pricePerUnit": 31
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
