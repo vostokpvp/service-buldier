@@ -2,12 +2,12 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
 import {
-  services,
   calculatePrice,
   type Service,
   type ServiceCategory,
   type SelectedService,
 } from "@/data/services";
+import { getStoredServices } from "@/hooks/useServices";
 import StepIndicator from "./StepIndicator";
 import SummaryBlock from "./SummaryBlock";
 import ContactForm from "./ContactForm";
@@ -15,6 +15,7 @@ import ContactForm from "./ContactForm";
 const STEPS = ["Service", "Category", "Configure", "Summary"];
 
 const ServiceBuilder = () => {
+  const services = getStoredServices();
   const [step, setStep] = useState(0);
   const [selectedService, setSelectedService] = useState<Service | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<ServiceCategory | null>(null);

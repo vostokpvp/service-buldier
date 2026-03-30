@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Trash2, Plus } from "lucide-react";
-import { type SelectedService, services, calculatePrice } from "@/data/services";
+import { type SelectedService, calculatePrice } from "@/data/services";
+import { getStoredServices } from "@/hooks/useServices";
 
 interface SummaryBlockProps {
   cart: SelectedService[];
@@ -9,6 +10,7 @@ interface SummaryBlockProps {
 }
 
 function getCartItemDetails(item: SelectedService) {
+  const services = getStoredServices();
   const service = services.find((s) => s.id === item.serviceId);
   const category = service?.categories.find((c) => c.id === item.categoryId);
   if (!category) return null;
